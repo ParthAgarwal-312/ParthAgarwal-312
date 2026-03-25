@@ -16,8 +16,7 @@
 
 ## 🛠️ Tech Stack & Tools
 - **Programming:** Python  
-- **Data Analysis:** Pandas, NumPy  
-- **Visualization:** Matplotlib, Tableau, Power BI    
+- **Data Analysis:** Pandas, NumPy      
 
 ---
 
