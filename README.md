@@ -43,6 +43,7 @@ To build a strong career in **Data Analytics and Finance**, where I can apply an
 ## 📫 Connect With Me
 - 💼 LinkedIn: https://www.linkedin.com/in/parth-agarwal-4060282a4/ 
 - 📧 Email: parthagarwal759@gmail.com
+- 📸 Instagram: https://www.instagram.com/parthagarwal_72/
 
 ---
 
